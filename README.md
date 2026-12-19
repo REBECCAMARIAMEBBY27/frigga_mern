@@ -73,7 +73,7 @@ The backend separates routing, controller logic, database models and centralized
 
 ```bash
 git clone https://github.com/REBECCAMARIAMEBBY27/frigga_mern
-cd cd frigga_mern
+cd  frigga_mern
 ```
 
 ### 2. Configure the backend
