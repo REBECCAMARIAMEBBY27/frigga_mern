@@ -72,8 +72,8 @@ The backend separates routing, controller logic, database models and centralized
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd internship-tracker
+git clone https://github.com/REBECCAMARIAMEBBY27/frigga_mern
+cd cd frigga_mern
 ```
 
 ### 2. Configure the backend
@@ -156,7 +156,14 @@ npm run build
 The list endpoint supports status filtering and search by company or role.
 
 ## Screenshots
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
 
+### Application List
+![Application List](screenshots/applications.png)
+
+### Application Status and History
+![Application Status and History](screenshots/status-history.png)
 
 
 ## AI Development Experience — Code0
